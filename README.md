@@ -486,6 +486,8 @@ Contributions are always welcome!
 * [Site Reliability Engineering for Native Mobile Apps - Abhijith Krishnappa](https://www.infoq.com/articles/site-reliability-engineering-mobile-apps/) - Case study: Halodoc adaptation of SRE principles for Native Mobile Apps
 * [SRE Best Practices by InfraCloud](https://www.infracloud.io/blogs/sre-best-practices/)
 
+* [Altostratus Field Notes](https://github.com/probizit9/altostratus-field-notes) - MIT-licensed pattern stories from production AI infrastructure (DGX, RKE2/OpenShift, Run:AI, Slurm, NCCL).
+
 ## Real-time Messaging
 * [#sre channel at Hangops Slack](https://hangops.slack.com/) - Discussion of Site Reliability Engineering generally.
 * [#incident_response channel at Hangops Slack](https://hangops.slack.com/) - Discussion about Incident Response.
